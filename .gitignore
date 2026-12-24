@@ -1,0 +1,22 @@
+# Dépendances (npm install)
+node_modules/
+
+# Rendus et bundle (npm run render / build)
+out/
+build/
+
+# Voix téléchargée par scripts/make_audio.py
+.voix/
+
+# Caches et journaux
+__pycache__/
+*.log
+*.tsbuildinfo
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Système
+.DS_Store
